@@ -1,4 +1,6 @@
-# Caixa na rua — notas do projeto
+# Caixa na rua (Toleguini Vendas) — notas do projeto
+
+Marca: Toleguini. `logo.png` (logo da empresa) fica no topo do app; `icon-192.png` e `icon-512.png` são o ícone de vendas criado pelo dono.
 
 App de caixa para vendedores de rua (Guilherme, irmão do dono do projeto, e Tony, o sogro). Eles têm pouca
 habilidade com celular: tudo precisa ser simples, com botões grandes e textos em português.

@@ -9,7 +9,7 @@
 <link rel="apple-touch-icon" href="icon-192.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<title>Caixa na rua</title>
+<title>Toleguini Vendas</title>
 <meta name="claude:search" content="Aplicativo de caixa para vendedores de rua que funciona sem internet, com o caixa de cada vendedor separado e uma visão dos dois juntos. Registra vendas e saídas por formulário ou por voz, tem cadastro de clientes, relatório com gráficos de quem mais comprou e o que mais vendeu, e troca as vendas entre celulares por link no WhatsApp. Parecido com um livro-caixa de bolso.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;800&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
@@ -134,6 +134,7 @@ textarea{width:100%;font:inherit;font-size:17px;min-height:110px;border:2px soli
 .toast{position:fixed;left:50%;bottom:84px;transform:translateX(-50%);background:var(--band);color:#fff;border-radius:14px;padding:10px 10px 10px 16px;display:none;gap:12px;align-items:center;z-index:20;max-width:calc(100% - 32px);box-shadow:0 8px 30px #0006}
 .toast.on{display:flex}
 .toast button{border:0;background:#ffffff1f;color:#fff;border-radius:10px;min-height:40px;padding:0 14px;font-weight:700}
+.logo{display:block;height:40px;width:auto;max-width:100%;border-radius:3px}
 .sync{font-size:13px;color:#b9c4e4;display:flex;align-items:center;gap:6px;margin-top:2px;white-space:nowrap}
 .toast{width:max-content}.toast span{min-width:0}.toast button{flex:none}
 .sync::before{content:'';width:8px;height:8px;border-radius:50%;background:#8a94b0;flex:none}
@@ -199,7 +200,7 @@ ul.sum p{margin:0;font-weight:600}ul.sum small{color:var(--mut);font-size:13px}
 <div id="app">
   <header>
     <div class="top">
-      <div><div class="brand">Caixa na rua</div><div class="sync" id="sync"></div></div>
+      <div><img class="logo" src="logo.png" alt="Toleguini" width="450" height="99"><div class="sync" id="sync"></div></div>
       <div class="day" id="daynav">
         <button id="prev" aria-label="Dia anterior">‹</button>
         <span id="dlabel">Hoje</span>
