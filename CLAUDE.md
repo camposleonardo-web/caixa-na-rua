@@ -1,6 +1,6 @@
 # Caixa na rua — notas do projeto
 
-App de caixa para vendedores de rua (o irmão e o sogro do dono do projeto). Eles têm pouca
+App de caixa para vendedores de rua (Guilherme, irmão do dono do projeto, e Tony, o sogro). Eles têm pouca
 habilidade com celular: tudo precisa ser simples, com botões grandes e textos em português.
 
 ## Como está feito
@@ -16,7 +16,7 @@ habilidade com celular: tudo precisa ser simples, com botões grandes e textos e
 
 ## Dados (`S`)
 
-- `vend`: os dois vendedores, ids fixos `a` (Irmão) e `b` (Sogro); os nomes podem ser trocados.
+- `vend`: os dois vendedores, ids fixos `a` (Guilherme) e `b` (Tony); os nomes podem ser trocados.
 - `m`: lançamentos `{id,v,d,tipo:'e'|'x',valor,cli,desc,cat,hora,u}`. `u` é a hora da última
   alteração; apagar vira lápide `{id,v,d,del:1,u}`. `r:1` marca o que veio de outro celular.
   `demo:1` marca os dados de exemplo (nunca são enviados).

@@ -255,7 +255,7 @@ ul.sum p{margin:0;font-weight:600}ul.sum small{color:var(--mut);font-size:13px}
       <div class="kpis" id="kpis"></div>
       <h2>Vendas por dia <span id="dsub"></span></h2>
       <div class="dchart" id="dchart"></div>
-      <div id="cmpw"><h2>Irmão × Sogro</h2><div class="quem" id="cmp"></div></div>
+      <div id="cmpw"><h2>Guilherme × Tony</h2><div class="quem" id="cmp"></div></div>
       <h2>Quem mais comprou</h2>
       <div class="bars rank" id="rcli"></div>
       <h2>O que mais vendeu</h2>
@@ -424,7 +424,7 @@ const pick=(v,ls,def)=>ls.find(c=>norm(c)===norm(v))||def;
 const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,7);
 const isD=s=>/^\d{4}-\d{2}-\d{2}$/.test(s);
 const now=()=>Date.now();
-const VD=()=>[{id:'a',nome:'Irmão'},{id:'b',nome:'Sogro'}];
+const VD=()=>[{id:'a',nome:'Guilherme'},{id:'b',nome:'Tony'}];
 const VC={a:'#2e6fd8',b:'#c26a00'};
 const DOW=['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'];
 const framed=self!==top;
@@ -467,7 +467,8 @@ function migrate(){
     for(const v in S.ini)for(const d in S.ini[v])if(typeof S.ini[v][d]==='number')S.ini[v][d]={valor:S.ini[v][d],u};
     S.vu=0;S.sent=0;S.ver=3;
   }
-  S.vend=Array.isArray(S.vend)&&S.vend.length===2?S.vend:VD();S.ini=S.ini||{};S.ini.a??={};S.ini.b??={};
+  S.vend=Array.isArray(S.vend)&&S.vend.length===2?S.vend:VD();
+  const OLD={a:'Irmão',b:'Sogro'};S.vend.forEach((v,i)=>{if(v.nome===OLD[v.id])v.nome=VD()[i].nome});S.ini=S.ini||{};S.ini.a??={};S.ini.b??={};
 }
 migrate();
 try{const p=JSON.parse(localStorage.getItem(PREF));if(p?.cur)S.cur=p.cur}catch(e){}
